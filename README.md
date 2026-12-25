@@ -9,20 +9,20 @@ Hello! :wave:
 <!--START_SECTION:waka-->
 
 ```txt
-From: 15 December 2026 - To: 21 December 2026
+From: 17 December 2026 - To: 23 December 2026
 
-Total Time: 3 hrs 15 mins
+Total Time: 11 hrs 23 mins
 
-Other        19 hrs 18 mins        █████████████████████▒░░░   85.54 %
-Markdown     1 hr 34 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.97 %
-TypeScript   24 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.79 %
-YAML         23 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.72 %
-JavaScript   17 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.29 %
-JSON         15 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.15 %
-Bash         8 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 %
-Text         3 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 %
-Terraform    2 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 %
-Git Config   1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 %
+Other        15 hrs 12 mins        ██████████████▒░░░░░░░░░░   57.17 %
+Markdown     9 hrs 5 mins          ████████▓░░░░░░░░░░░░░░░░   34.18 %
+TypeScript   1 hr                  █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 %
+Text         32 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.06 %
+YAML         12 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.80 %
+JavaScript   10 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.68 %
+Bash         9 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 %
+Terraform    5 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 %
+Lua          3 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 %
+JSON         2 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 %
 ```
 
 <!--END_SECTION:waka-->
